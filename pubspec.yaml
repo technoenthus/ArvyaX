@@ -1,0 +1,40 @@
+name: arvyax
+description: ArvyaX - Immersive Mindfulness Sessions
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Local persistence
+  hive_flutter: ^1.1.0
+
+  # Audio playback
+  just_audio: ^0.9.40
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # Unique IDs
+  uuid: ^4.5.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/audio/

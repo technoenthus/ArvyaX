@@ -1,0 +1,56 @@
+[
+  {
+    "id": "forest-focus",
+    "title": "Forest Focus",
+    "tag": "Focus",
+    "durationMinutes": 3,
+    "description": "Step into a tranquil forest where filtered light and gentle birdsong dissolve distraction, guiding your mind into effortless, sustained focus.",
+    "sensoryRecipes": ["Pine Breeze", "Warm Light", "Soft Moss", "Binaural"],
+    "imageUrl": "https://picsum.photos/seed/forest123/800/500"
+  },
+  {
+    "id": "ocean-calm",
+    "title": "Ocean Calm",
+    "tag": "Calm",
+    "durationMinutes": 5,
+    "description": "Drift with the tide as rhythmic waves carry tension away, leaving a stillness as vast and open as the sea itself.",
+    "sensoryRecipes": ["Salt Air", "Warm Sand", "Mist", "Delta Waves"],
+    "imageUrl": "https://picsum.photos/seed/ocean456/800/500"
+  },
+  {
+    "id": "night-rain",
+    "title": "Night Rain",
+    "tag": "Sleep",
+    "durationMinutes": 8,
+    "description": "Let soft rainfall on distant rooftops ease you into a restful surrender. Each drop a permission to let the day dissolve.",
+    "sensoryRecipes": ["Soft Rain", "Cool Air", "Petrichor", "Theta Waves"],
+    "imageUrl": "https://picsum.photos/seed/rain789/800/500"
+  },
+  {
+    "id": "mountain-reset",
+    "title": "Mountain Reset",
+    "tag": "Reset",
+    "durationMinutes": 4,
+    "description": "High above the noise, crisp mountain air clears the mind and returns you to what matters. A reset for the senses.",
+    "sensoryRecipes": ["Alpine Breeze", "Stone Cool", "Silence", "Binaural"],
+    "imageUrl": "https://picsum.photos/seed/mountain321/800/500"
+  },
+  {
+    "id": "deep-work",
+    "title": "Deep Work Flow",
+    "tag": "Focus",
+    "durationMinutes": 6,
+    "description": "A carefully tuned sonic environment that builds a protective bubble around your attention, inviting deep, uninterrupted flow.",
+    "sensoryRecipes": ["White Noise", "Warm Light", "Cool Breeze", "Gamma Waves"],
+    "imageUrl": "https://picsum.photos/seed/deepwork654/800/500"
+  },
+  {
+    "id": "twilight-unwind",
+    "title": "Twilight Unwind",
+    "tag": "Calm",
+    "durationMinutes": 7,
+    "description": "As the day dims, let warm amber tones and gentle stillness guide you from the busyness of doing into the quiet of being.",
+    "sensoryRecipes": ["Warm Glow", "Amber Light", "Soft Wind", "Alpha Waves"],
+    "imageUrl": "https://picsum.photos/seed/twilight987/800/500"
+  }
+]
